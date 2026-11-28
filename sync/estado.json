@@ -40,6 +40,14 @@
     "mariana": "a27d098307b8"
    }
   },
+  "tsl-cambio-vuelo": {
+   "base": "1753f3b39bba",
+   "visto": {
+    "instalada": null,
+    "luis": "1753f3b39bba",
+    "mariana": null
+   }
+  },
   "tsl-cotizacion-completa": {
    "base": "3ac8257d1e56",
    "visto": {
@@ -81,9 +89,9 @@
    }
   },
   "tsl-cotizar-traslados-rolzo": {
-   "base": "1f793e87d8f6",
+   "base": "519d62659b16",
    "visto": {
-    "instalada": "1f793e87d8f6",
+    "instalada": "519d62659b16",
     "luis": "1f793e87d8f6",
     "mariana": "1f793e87d8f6"
    }
@@ -113,5 +121,5 @@
    }
   }
  },
- "ultima_revision": "2026-11-27 07:24"
+ "ultima_revision": "2026-11-28 07:25"
 }
