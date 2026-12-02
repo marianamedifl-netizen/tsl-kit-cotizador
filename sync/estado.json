@@ -1,5 +1,13 @@
 {
  "skills": {
+  "nuba-convenios-hoteles": {
+   "base": "245efc60f4f3",
+   "visto": {
+    "instalada": null,
+    "luis": "245efc60f4f3",
+    "mariana": null
+   }
+  },
   "nuba-core-cobro": {
    "base": "097223fa3080",
    "visto": {
@@ -21,6 +29,22 @@
    "visto": {
     "instalada": "dd9c91267e2a",
     "luis": "7700dda7a3f2",
+    "mariana": null
+   }
+  },
+  "nuba-dmcs": {
+   "base": "f02d1ad01d78",
+   "visto": {
+    "instalada": null,
+    "luis": "f02d1ad01d78",
+    "mariana": null
+   }
+  },
+  "nuba-promos-netas-aereas": {
+   "base": "8abe6e9f2046",
+   "visto": {
+    "instalada": null,
+    "luis": "8abe6e9f2046",
     "mariana": null
    }
   },
@@ -81,10 +105,10 @@
    }
   },
   "tsl-cotizar-hoteles-sabre": {
-   "base": "dd96e0fa8d6a",
+   "base": "29cbe63a446a",
    "visto": {
     "instalada": "dd96e0fa8d6a",
-    "luis": "819ad9b0b3af",
+    "luis": "29cbe63a446a",
     "mariana": "dd96e0fa8d6a"
    }
   },
@@ -121,5 +145,5 @@
    }
   }
  },
- "ultima_revision": "2026-12-01 07:24"
+ "ultima_revision": "2026-12-02 07:26"
 }
