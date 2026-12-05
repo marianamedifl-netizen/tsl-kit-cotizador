@@ -9,10 +9,10 @@
    }
   },
   "nuba-core-cobro": {
-   "base": "097223fa3080",
+   "base": "0db7f2b34425",
    "visto": {
     "instalada": "097223fa3080",
-    "luis": "097223fa3080",
+    "luis": "0db7f2b34425",
     "mariana": null
    }
   },
@@ -81,10 +81,10 @@
    }
   },
   "tsl-cotizacion-hoteles": {
-   "base": "5a5cafe695cc",
+   "base": "a6a7ff508968",
    "visto": {
     "instalada": "5a5cafe695cc",
-    "luis": "5a5cafe695cc",
+    "luis": "a6a7ff508968",
     "mariana": "5a5cafe695cc"
    }
   },
@@ -145,5 +145,5 @@
    }
   }
  },
- "ultima_revision": "2026-12-04 07:24"
+ "ultima_revision": "2026-12-05 07:24"
 }
