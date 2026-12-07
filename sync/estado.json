@@ -105,9 +105,9 @@
    }
   },
   "tsl-cotizar-hoteles-sabre": {
-   "base": "29cbe63a446a",
+   "base": "1c0027fa75e3",
    "visto": {
-    "instalada": "dd96e0fa8d6a",
+    "instalada": "1c0027fa75e3",
     "luis": "29cbe63a446a",
     "mariana": "dd96e0fa8d6a"
    }
@@ -145,5 +145,5 @@
    }
   }
  },
- "ultima_revision": "2026-12-06 07:24"
+ "ultima_revision": "2026-12-07 07:25"
 }
