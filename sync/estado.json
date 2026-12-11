@@ -9,10 +9,10 @@
    }
   },
   "nuba-core-cobro": {
-   "base": "0db7f2b34425",
+   "base": "076cc6a172ad",
    "visto": {
     "instalada": "097223fa3080",
-    "luis": "0db7f2b34425",
+    "luis": "076cc6a172ad",
     "mariana": null
    }
   },
@@ -145,5 +145,5 @@
    }
   }
  },
- "ultima_revision": "2026-12-10 07:24"
+ "ultima_revision": "2026-12-11 07:24"
 }
